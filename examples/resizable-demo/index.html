@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+  <head>
+  <!-- INJECTED HEADER -->
+  <meta name="viewport" content="width=device-width,maximum-scale=2">
+  <link rel="icon" type="image/x-icon" href="/blockly-samples/favicon.ico" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,300,300italic,400italic,500,500italic,700,700italic" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="https://blocklycodelabs.dev/styles/main.css" />
+  <link rel="stylesheet" href="/blockly-samples/css/custom.css"/>
+  <!-- END INJECTED HEADER -->
+    <meta charset="utf-8" />
+    <title>Resizable Blockly</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        background-color: #fff;
+        font-family: sans-serif;
+        overflow: hidden;
+      }
+      h1 {
+        font-weight: normal;
+        font-size: 140%;
+      }
+      table {
+        height: 100%;
+        width: 100%;
+      }
+      #blocklyArea {
+        height: 99%;
+        background: #fc9;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body class="root">
+      
+  <!-- NAV BAR -->
+  <nav id="toolbar">
+    <a href="/blockly-samples" id="arrow-back">
+      <i class="material-icons">close</i>
+      <img src="https://blocklycodelabs.dev/images/logo_knockout.png" class="logo-devs"
+        alt="Blockly sample" />
+    </a>
+
+    <div class="title-grow">
+      <div class="title">Resizable Blockly</div>
+      <div class="subtitle">Inject Blockly into a page as a resizable element.</div>
+    </div>
+
+    <a href="https://github.com/raspberrypifoundation/blockly-samples/blob/main/examples/resizable-demo" class="button" target="_blank">View code</a>
+  </nav>
+  <!-- END NAV BAR -->
+      <main id="main" class="has-tabs">
+        <div class="drop-shadow"></div>
+        
+        
+    <table>
+      <tr>
+        <td>
+          <p>
+            The first step in creating a resizable Blockly workspace is to use
+            CSS or tables to create an area for it. Next,
+            <a href="overlay.html">inject Blockly</a> over that area.
+          </p>
+
+          <p>
+            &rarr; More info on
+            <a
+              href="https://developers.google.com/blockly/guides/configure/web/resizable"
+              >injecting resizable Blockly</a
+            >&hellip;
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td id="blocklyArea">Blockly will be positioned here.</td>
+      </tr>
+    </table>
+  </main>
+  
+  <!-- FOOTER  -->
+  <footer id="footer">
+    <div class="footer-wrapper site-width">
+      <div class="link-list">
+        <label>Developer Resources</label>
+        <ul>
+          <li><a target="_blank" href="https://developers.google.com/blockly/guides/overview/">Developer Docs</a></li>
+          <li><a target="_blank" href="https://blocklycodelabs.dev/">Codelabs</a></li>
+          <li><a target="_blank" href="https://raspberrypifoundation.github.io/blockly-samples/developer-tools/index.html">Developer
+              Tools</a></li>
+        </ul>
+      </div>
+      <div class="link-list">
+        <label>Github</label>
+        <ul>
+          <li><a target="_blank" href="https://github.com/raspberrypifoundation/blockly/">Blockly Sources</a></li>
+          <li><a target="_blank" href="https://github.com/raspberrypifoundation/blockly-samples/">Blockly Samples</a></li>
+        </ul>
+      </div>
+      <div class="link-list">
+        <label>Support</label>
+        <ul>
+          <li><a target="_blank" href="https://groups.google.com/forum/#!forum/blockly/">Support</a></li>
+        </ul>
+        <div>Published with <a href="https://pages.github.com">GitHub Pages</a></div>
+      </div>
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+</body>
+</html>

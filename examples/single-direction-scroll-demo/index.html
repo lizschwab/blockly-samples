@@ -1,0 +1,157 @@
+<!doctype html>
+<html>
+  <head>
+  <!-- INJECTED HEADER -->
+  <meta name="viewport" content="width=device-width,maximum-scale=2">
+  <link rel="icon" type="image/x-icon" href="/blockly-samples/favicon.ico" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,300,300italic,400italic,500,500italic,700,700italic" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="https://blocklycodelabs.dev/styles/main.css" />
+  <link rel="stylesheet" href="/blockly-samples/css/custom.css"/>
+  <!-- END INJECTED HEADER -->
+    <meta charset="utf-8" />
+    <title>Single-direction Scrolling</title>
+    <script src="../lib/blockly/blockly_compressed.js"></script>
+    <script src="../lib/blockly/blocks_compressed.js"></script>
+    <script src="../lib/blockly/msg/en.js"></script>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      .description {
+        flex: 0 1 auto;
+      }
+
+      .demo {
+        display: flex;
+        flex-flow: column;
+        height: 100%;
+      }
+
+      #blocklyDiv {
+        flex: 1 1 auto;
+      }
+    </style>
+  </head>
+
+  <body class="root">
+      
+  <!-- NAV BAR -->
+  <nav id="toolbar">
+    <a href="/blockly-samples" id="arrow-back">
+      <i class="material-icons">close</i>
+      <img src="https://blocklycodelabs.dev/images/logo_knockout.png" class="logo-devs"
+        alt="Blockly sample" />
+    </a>
+
+    <div class="title-grow">
+      <div class="title">Single-direction Scrolling</div>
+      <div class="subtitle">Use Blockly with single-direction scrolling.</div>
+    </div>
+
+    <a href="https://github.com/raspberrypifoundation/blockly-samples/blob/main/examples/single-direction-scroll-demo" class="button" target="_blank">View code</a>
+  </nav>
+  <!-- END NAV BAR -->
+      <main id="main" class="has-tabs">
+        <div class="drop-shadow"></div>
+        
+        
+    <div class="demo">
+      <p class="description">
+        This is a simple demo of configuring single-direction scrollbars.
+      </p>
+
+      <div id="blocklyDiv"></div>
+    </div>
+
+    <script>
+      var toolbox = {
+        kind: 'flyoutToolbox',
+        contents: [
+          {
+            kind: 'block',
+            type: 'controls_if',
+          },
+          {
+            kind: 'block',
+            type: 'logic_compare',
+          },
+          {
+            kind: 'block',
+            type: 'controls_repeat_ext',
+          },
+          {
+            kind: 'block',
+            type: 'math_number',
+            fields: {
+              NUM: 123,
+            },
+          },
+          {
+            kind: 'block',
+            type: 'math_arithmetic',
+          },
+          {
+            kind: 'block',
+            type: 'text',
+          },
+          {
+            kind: 'block',
+            type: 'text_print',
+          },
+        ],
+      };
+
+      var demoWorkspace = Blockly.inject('blocklyDiv', {
+        media: '../lib/blockly/media/',
+        toolbox: toolbox,
+        grid: {
+          spacing: 25,
+          length: 3,
+          colour: '#ccc',
+          snap: true,
+        },
+        move: {
+          scrollbars: {
+            vertical: true,
+            horizontal: false,
+          },
+        },
+      });
+    </script>
+  </main>
+  
+  <!-- FOOTER  -->
+  <footer id="footer">
+    <div class="footer-wrapper site-width">
+      <div class="link-list">
+        <label>Developer Resources</label>
+        <ul>
+          <li><a target="_blank" href="https://developers.google.com/blockly/guides/overview/">Developer Docs</a></li>
+          <li><a target="_blank" href="https://blocklycodelabs.dev/">Codelabs</a></li>
+          <li><a target="_blank" href="https://raspberrypifoundation.github.io/blockly-samples/developer-tools/index.html">Developer
+              Tools</a></li>
+        </ul>
+      </div>
+      <div class="link-list">
+        <label>Github</label>
+        <ul>
+          <li><a target="_blank" href="https://github.com/raspberrypifoundation/blockly/">Blockly Sources</a></li>
+          <li><a target="_blank" href="https://github.com/raspberrypifoundation/blockly-samples/">Blockly Samples</a></li>
+        </ul>
+      </div>
+      <div class="link-list">
+        <label>Support</label>
+        <ul>
+          <li><a target="_blank" href="https://groups.google.com/forum/#!forum/blockly/">Support</a></li>
+        </ul>
+        <div>Published with <a href="https://pages.github.com">GitHub Pages</a></div>
+      </div>
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+</body>
+</html>
